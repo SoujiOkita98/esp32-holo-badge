@@ -1,0 +1,5 @@
+# Used only at build time. tools/flash.py never writes a partition table:
+# the stock bootloader guards the one already on the badge (see docs/lessons.md).
+nvs,      data, nvs,     0x9000,  0x5000,
+otadata,  data, ota,     0xe000,  0x2000,
+factory,  app,  factory, 0x10000, 0x70000,

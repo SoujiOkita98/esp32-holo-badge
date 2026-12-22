@@ -1,0 +1,11 @@
+build/
+sdkconfig
+sdkconfig.old
+__pycache__/
+.DS_Store
+# Backups can contain Wi-Fi passwords
+backups/
+*.bin
+# Your own drawings stay on your computer
+art/*
+!art/example/
