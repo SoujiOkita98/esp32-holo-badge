@@ -16,7 +16,7 @@ A round ESP32 screen turned into a holographic pin badge. Tilt it and the light,
 | Glitter | up to 2,400 flakes, each facing its own way |
 | Code | C with ESP-IDF on the badge, Python on the computer |
 
-Measured on a real badge lying still, with the build made just before this repository was tidied up.
+Measured on a real badge lying still, with the build made just before this repository was tidied up. **The tidied version has not run on a badge yet.** On a computer, its drawing and motion code gives exactly the same results as the measured build.
 
 ## What it reacts to
 
